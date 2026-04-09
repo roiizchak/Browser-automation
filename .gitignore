@@ -1,0 +1,27 @@
+# Claude Code workspace
+.claude/
+CLAUDE.md
+context/
+outputs/
+plans/
+
+# Playwright
+.playwright/
+.playwright-cli/
+
+# Logs & generated
+*.log
+post-log.json
+pre-log.json
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment & secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
